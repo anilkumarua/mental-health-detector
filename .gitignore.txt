@@ -1,0 +1,6 @@
+venv/
+*.pyc
+__pycache__/
+token.pickle
+credentials.json
+sentiment_data.csv
